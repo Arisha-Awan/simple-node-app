@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    container_name: simple-node-app
+    ports:
+      - "4000:4000"
+    restart: unless-stopped
